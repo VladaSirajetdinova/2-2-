@@ -1,176 +1,161 @@
-/* =========================================================
-   ЗАДАНИЕ 3: Базовые стили и настройки box-sizing (из работы)
-   ========================================================= */
 html {
-    box-sizing: border-box; /* Учитываем padding и border внутри ширины и высоты элементов */
+    box-sizing: border-box;
 }
 
 *,
 *::before,
 *::after {
-    box-sizing: inherit; /* Наследуем box-sizing: border-box всеми элементами на странице */
+    box-sizing: inherit;
 }
 
 body {
-    min-width: 1100px; /* Минимальная ширина страницы по графическому макету (Задание 3) */
-    margin: 0; /* Убираем стандартные отступы браузера */
-    padding: 0; /* Убираем внутренние отступы */
-    font-family: "Montserrat", "Arial", sans-serif; /* Основной шрифт макета (Задание 3) */
-    font-size: 14px; /* Базовый размер шрифта */
-    line-height: 22px; /* Базовая высота строки */
-    font-weight: 400; /* Обычное начертание шрифта */
-    color: #3a2117; /* Тёмно-коричневый осенний цвет текста */
-    background-color: #fffaf3; /* Тёплый светло-кремовый фон страницы */
+    min-width: 1100px;
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", "Arial", sans-serif;
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: 400;
+    color: #3a2117;
+    background-color: #fffaf3;
 }
 
 a {
-    text-decoration: none; /* Убираем стандартное подчёркивание у всех ссылок (Задание 3) */
-    color: inherit; /* Ссылки наследуют цвет родителя */
+    text-decoration: none;
+    color: inherit;
 }
 
 ul {
-    list-style: none; /* Убираем маркеры-точки у всех списков на странице (Задание 4, рис. 109) */
-    margin: 0; /* Обнуляем внешние отступы списков */
-    padding: 0; /* Обнуляем внутренние отступы списков */
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
-/* Контейнер для центрирования содержимого всех 10 секций (Задание 3) */
 .container {
-    position: relative; /* Точка отсчёта для абсолютно позиционированных элементов внутри */
-    max-width: 1110px; /* Ширина рабочей сетки макета — 1110px */
-    margin: 0 auto; /* Центрируем контейнер по горизонтали */
+    position: relative;
+    max-width: 1110px;
+    margin: 0 auto;
 }
 
-/* Базовая flex-обёртка внутри секций (Задание 4) */
 .section__wrapper {
-    display: flex; /* Выстраиваем дочерние блоки с помощью Flexbox */
-    flex-direction: row; /* Основная ось — слева направо */
+    display: flex;
+    flex-direction: row;
 }
 
-/* Общий стиль заголовков секций каталога */
 .section__title {
-    margin: 0 0 60px; /* Отступ снизу до карточек товаров */
-    text-align: center; /* Выравнивание заголовка по центру */
-    font-size: 36px; /* Крупный размер заголовка */
-    line-height: 44px; /* Высота строки заголовка */
-    font-weight: 700; /* Жирное начертание */
-    text-transform: uppercase; /* Заглавные буквы, как в макете */
-    color: #5c240e; /* Насыщенный каштановый осенний цвет */
+    margin: 0 0 60px;
+    text-align: center;
+    font-size: 36px;
+    line-height: 44px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #5c240e;
 }
 
-/* Общий стиль осенних кнопок (Задание 5) */
 .button {
-    display: block; /* Блочное отображение для задания ширины и отступов */
-    width: 240px; /* Ширина кнопки по макету (Задание 5) */
-    padding: 18px 0; /* Внутренние отступы сверху и снизу */
-    text-align: center; /* Текст по центру кнопки */
-    background-color: #c46a2d; /* Тёплый терракотово-осенний цвет кнопки */
-    text-transform: uppercase; /* Заглавные буквы на кнопке */
-    font-size: 16px; /* Размер шрифта текста кнопки */
-    font-weight: 500; /* Полужирное начертание */
-    color: #fff8ee; /* Кремово-белый цвет текста */
-    border: none; /* Без рамки */
-    cursor: pointer; /* Курсор-рука при наведении */
+    display: block;
+    width: 240px;
+    padding: 18px 0;
+    text-align: center;
+    background-color: #c46a2d;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff8ee;
+    border: none;
+    cursor: pointer;
 }
 
-/* Интерактивность кнопок через :hover и :active (самостоятельное задание) */
 .button:hover {
-    background-color: #9e4818; /* Более глубокий терракотовый цвет при наведении */
+    background-color: #9e4818;
 }
 
 .button:active {
-    background-color: #78320d; /* Тёмный оттенок в момент нажатия */
+    background-color: #78320d;
 }
 
 .button--center {
-    margin: 55px auto 0; /* Центрируем кнопку «Все модели» под карточками */
+    margin: 55px auto 0;
 }
 
 .button--small {
-    width: 80px; /* Узкая кнопка со стрелкой в секции коллекций */
-    padding: 8px 0; /* Компактные вертикальные отступы */
-    font-size: 20px; /* Крупный символ стрелки */
+    width: 80px;
+    padding: 8px 0;
+    font-size: 20px;
 }
 
-/* =========================================================
-   ЗАДАНИЯ 4 и 7: Шапка и фиксированное главное меню
-   ========================================================= */
 .header {
-    min-height: 700px; /* Минимальная высота всей шапки (меню + баннер) */
-    background-color: #f9efe1; /* Тёплый осенний кремовый фон шапки */
+    min-height: 700px;
+    background-color: #f9efe1;
 }
 
-/* Секция 1: главное меню, закреплённое вверху окна браузера (Задание 7) */
 .header-menu {
-    min-height: 90px; /* Высота панели главного меню (Задание 4) */
-    position: fixed; /* Фиксируем меню вверху окна при прокрутке (Задание 7) */
-    width: 100%; /* Растягиваем фиксированное меню на всю ширину экрана */
-    top: 0; /* Прижимаем к самому верхнему краю окна */
-    left: 0; /* Прижимаем к левому краю */
-    z-index: 100; /* Выводим меню поверх всех остальных блоков страницы (Задание 7) */
-    background-color: #f9efe1; /* Непрозрачный осенний фон, чтобы текст под меню не просвечивал */
-    border-bottom: 1px solid #e6cfb3; /* Тонкая осенняя линия-разделитель под меню */
+    min-height: 90px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background-color: #f9efe1;
+    border-bottom: 1px solid #e6cfb3;
 }
 
 .header-menu .section__wrapper {
-    min-height: 90px; /* Растягиваем обёртку на высоту меню */
-    justify-content: space-between; /* Равномерно разводим 4 блока (меню, лого, меню, корзина) */
-    align-items: center; /* Выравниваем все элементы меню по вертикальному центру */
+    min-height: 90px;
+    justify-content: space-between;
+    align-items: center;
 }
 
-/* Списки в меню и корзине сделаны flex-контейнерами (Задание 4, рис. 109) */
 .mainmenu__list,
 .basket__list {
-    display: flex; /* Выстраиваем пункты списков в горизонтальную строку */
-    align-items: center; /* Центрируем по вертикали */
+    display: flex;
+    align-items: center;
 }
 
 .mainmenu__item {
-    margin-right: 32px; /* Расстояние между пунктами меню */
+    margin-right: 32px;
 }
 
 .mainmenu__item:last-child {
-    margin-right: 0; /* У последнего пункта отступ справа убираем */
+    margin-right: 0;
 }
 
 .menu__link {
-    font-size: 14px; /* Размер шрифта пунктов меню */
-    font-weight: 500; /* Средняя жирность текста */
-    color: #3a2117; /* Тёмно-коричневый цвет ссылок */
+    font-size: 14px;
+    font-weight: 500;
+    color: #3a2117;
 }
 
 .menu__link:visited {
-    color: #5c3322; /* Цвет уже посещённой ссылки (самостоятельное задание) */
+    color: #5c3322;
 }
 
 .menu__link:hover {
-    color: #b85320; /* Яркий осенний рыжий цвет при наведении */
+    color: #b85320;
 }
 
 .menu__link:active {
-    color: #7a2d0d; /* Тёмный цвет в момент клика */
+    color: #7a2d0d;
 }
 
-/* Иконка маленькой стрелки выпадающего списка у первых 3 пунктов меню (Задание 4) */
 .menu__link--arrow::after {
-    content: " ▾"; /* Добавляем символ треугольника вниз после текста ссылки */
-    font-size: 12px; /* Небольшой размер стрелки */
-    color: #b85320; /* Осенний акцентный цвет стрелки */
+    content: " ▾";
+    font-size: 12px;
+    color: #b85320;
 }
 
-/* Логотип в центре шапки */
 .header__logo {
-    display: flex; /* Выстраиваем графический знак и название рядом */
-    align-items: center; /* Центрируем логотип и текст по вертикали */
-    gap: 12px; /* Расстояние между значком и названием */
-    font-size: 22px; /* Размер названия магазина */
-    font-weight: 700; /* Жирное начертание */
-    letter-spacing: 2px; /* Разрядка букв */
-    color: #5c240e; /* Каштановый цвет названия */
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #5c240e;
 }
 
 .basket__item {
-    margin-left: 14px; /* Отступ между иконкой корзины и счётчиком товаров */
+    margin-left: 14px;
 }
 
 .basket__item:first-child {
@@ -178,117 +163,108 @@ ul {
 }
 
 .basket__link {
-    display: flex; /* Убирает лишний нижний зазор у иконок внутри ссылок */
+    display: flex;
     align-items: center;
 }
 
-/* =========================================================
-   ЗАДАНИЯ 5 и 6: Секция 2 — баннер-слайдер и кнопки
-   ========================================================= */
 .banner {
-    padding-top: 90px; /* Компенсирует высоту фиксированного меню (90px), чтобы баннер не заезжал под него (Задание 7) */
-    padding-bottom: 50px; /* Нижний отступ секции баннера */
+    padding-top: 90px;
+    padding-bottom: 50px;
 }
 
 .slider__wrapper {
-    position: relative; /* Относительное позиционирование, чтобы кнопки слайдера ориентировались на этот блок (Задание 6) */
+    position: relative;
 }
 
-/* Слайд баннера с фоновым фото i.webp (Задание 5, рис. 112) */
 .slider__item {
-    display: flex; /* Размещаем левый текстовый блок и правый блок цены в строку */
-    padding-top: 120px; /* Отступ сверху внутри слайда */
-    justify-content: space-between; /* Разводим текст к левому краю, а цену — к правому */
-    min-height: 540px; /* Минимальная высота слайда */
-    background: url("../img/i.webp") no-repeat 74% center / 315px auto; /* Осеннее фото i.webp фоном слайда без наложения на текст */
+    display: flex;
+    padding-top: 120px;
+    justify-content: space-between;
+    min-height: 540px;
+    background: url("../img/i.webp") no-repeat 74% center / 315px auto;
 }
 
 .slider__text {
-    margin: 0 0 18px; /* Отступ снизу до крупного заголовка */
-    font-size: 30px; /* Размер шрифта подзаголовка (Задание 5) */
+    margin: 0 0 18px;
+    font-size: 30px;
     line-height: 36px;
-    color: #5c2d17; /* Тёплый коричневый цвет */
+    color: #5c2d17;
 }
 
 .slider__big-text {
-    margin: 0 0 40px; /* Отступ снизу до кнопки */
+    margin: 0 0 40px;
     font-family: "Montserrat", "Arial", sans-serif;
-    font-weight: 700; /* Жирный шрифт (Задание 5) */
-    font-size: 55px; /* Крупный размер заголовка (Задание 5) */
+    font-weight: 700;
+    font-size: 55px;
     line-height: 64px;
-    text-transform: uppercase; /* Заглавные буквы */
-    color: #3a1d10; /* Глубокий кофейный цвет */
+    text-transform: uppercase;
+    color: #3a1d10;
 }
 
 .slider__item-price {
     font-family: "Montserrat", "Arial", sans-serif;
-    font-weight: 700; /* Жирное начертание цен (Задание 5) */
+    font-weight: 700;
     text-transform: uppercase;
-    text-align: right; /* Выравнивание цен по правому краю */
+    text-align: right;
 }
 
 .slider__price--old {
     margin: 0 0 10px;
-    font-size: 24px; /* Размер старой цены (Задание 5) */
-    text-decoration-line: line-through; /* Перечёркиваем старую цену (Задание 5) */
+    font-size: 24px;
+    text-decoration-line: line-through;
     color: #5c3a28;
 }
 
 .slider__price--new {
     margin: 0;
-    font-size: 42px; /* Размер новой цены со скидкой (Задание 5) */
-    color: #b8381c; /* Яркий осенний красно-терракотовый цвет новой цены */
+    font-size: 42px;
+    color: #b8381c;
 }
 
-/* Управляющие кнопки слайдера с абсолютным позиционированием (Задание 6) */
 .slider__button {
-    position: absolute; /* Выносим кнопки за пределы слайда по левому и правому краю (Задание 6) */
-    top: 50%; /* Ставим кнопки по вертикальному центру слайда */
-    transform: translateY(-50%); /* Точно центрируем по вертикали */
-    background: transparent; /* Прозрачный фон кнопки */
-    border: none; /* Убираем стандартную рамку кнопки */
-    padding: 8px; /* Удобная область нажатия */
-    cursor: pointer; /* Курсор-рука */
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
 }
 
 .slider__button--prev {
-    left: -65px; /* Выносим кнопку «назад» влево за пределы слайда (Задание 6) */
+    left: -65px;
 }
 
 .slider__button--next {
-    right: -65px; /* Выносим кнопку «вперёд» вправо за пределы слайда (Задание 6) */
+    right: -65px;
 }
 
 .slider__button:hover {
-    opacity: 0.7; /* Лёгкая реакция стрелок при наведении */
+    opacity: 0.7;
 }
 
-/* Полоски навигации по слайдам внизу баннера */
 .slider__dots {
-    display: flex; /* Выстраиваем полоски в ряд */
-    justify-content: center; /* Центрируем полоски под баннером */
-    gap: 15px; /* Расстояние между полосками */
+    display: flex;
+    justify-content: center;
+    gap: 15px;
     margin-top: 20px;
 }
 
 .slider__dot {
-    width: 40px; /* Ширина полоски */
-    height: 7px; /* Толщина полоски */
-    background-color: #dec4a6; /* Спокойный песочный цвет неактивного слайда */
+    width: 40px;
+    height: 7px;
+    background-color: #dec4a6;
 }
 
 .slider__dot--active {
-    background-color: #c46a2d; /* Акцентный терракотовый цвет активного слайда */
+    background-color: #c46a2d;
 }
 
-/* =========================================================
-   СЕКЦИЯ 3: Бесплатная доставка (delivery)
-   ========================================================= */
 .delivery {
-    padding: 70px 0 65px; /* Внутренние отступы сверху и снизу */
-    background-color: #3e1e11; /* Глубокий осенний каштаново-шоколадный фон */
-    color: #fff6ea; /* Светлый кремовый цвет текста */
-    text-align: center; /* Весь текст секции по центру */
+    padding: 70px 0 65px;
+    background-color: #3e1e11;
+    color: #fff6ea;
+    text-align: center;
 }
 
 .delivery__title {
@@ -300,7 +276,7 @@ ul {
 }
 
 .delivery__title span {
-    font-weight: 400; /* Более тонкое начертание у «ОТ 3000₽», как в макете */
+    font-weight: 400;
 }
 
 .delivery__text {
@@ -310,23 +286,20 @@ ul {
     color: #f0d7ba;
 }
 
-/* =========================================================
-   СЕКЦИЯ 4: Две осенние коллекции (men-women)
-   ========================================================= */
 .men-women {
-    background: linear-gradient(to right, #f9efe1 50%, #f1dfc6 50%); /* Разделённый фон: светлый слева и песочный справа */
+    background: linear-gradient(to right, #f9efe1 50%, #f1dfc6 50%);
 }
 
 .collection__item {
-    width: 50%; /* Каждая коллекция занимает ровно половину ширины контейнера */
-    padding: 55px 25px 0 25px; /* Отступы внутри блока коллекции */
-    display: flex; /* Размещаем текст слева, а картинку справа */
-    justify-content: space-between; /* Разводим текст и фото по краям */
-    align-items: flex-end; /* Прижимаем картинку к нижнему краю секции */
+    width: 50%;
+    padding: 55px 25px 0 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
 }
 
 .collection__info {
-    padding-bottom: 50px; /* Отступ снизу под кнопкой */
+    padding-bottom: 50px;
 }
 
 .collection__title {
@@ -338,7 +311,7 @@ ul {
 }
 
 .collection__title span {
-    font-weight: 700; /* Выделяем первое слово жирным, как в макете */
+    font-weight: 700;
 }
 
 .collection__desc {
@@ -348,105 +321,97 @@ ul {
 }
 
 .collection__img {
-    width: 190px; /* Ширина изображения коллекции */
-    height: 180px; /* Высота изображения */
-    object-fit: cover; /* Аккуратное кадрирование фото i.webp */
-    display: block; /* Убирает нижний строчный зазор */
+    width: 190px;
+    height: 180px;
+    object-fit: cover;
+    display: block;
 }
 
-/* =========================================================
-   ЗАДАНИЕ 8: Секция 5 — 8 блоков категорий (dress)
-   ========================================================= */
 .dress {
-    background-color: #fffaf3; /* Светлый кремовый фон вокруг сетки */
+    background-color: #fffaf3;
 }
 
 .dress__wrapper {
-    flex-wrap: wrap; /* Разрешаем перенос 8 блоков на 2 строки по 4 блока (Задание 8) */
+    flex-wrap: wrap;
 }
 
 .dress__item {
-    position: relative; /* Точка отсчёта для абсолютного позиционирования картинки и подписи (Задание 8) */
-    width: 277px; /* Ширина одного блока по методичке (4 * 277px ≈ 1110px) */
-    height: 236px; /* Высота одного блока по методичке (Задание 8) */
-    text-align: right; /* Выравнивание содержимого по правому краю (из шаблона работы) */
-    overflow: hidden; /* Скрываем всё, что выходит за рамки плитки */
+    position: relative;
+    width: 277px;
+    height: 236px;
+    text-align: right;
+    overflow: hidden;
 }
 
-/* Чередующиеся осенние фоновые цвета плиток (Задание 8) */
 .dress__item--grey {
-    background-color: #f0ddc4; /* Тёплый песочный тон (осенний аналог #f4f4f4) */
+    background-color: #f0ddc4;
 }
 
 .dress__item--cream {
-    background-color: #faf2e6; /* Светло-кремовый тон (осенний аналог #f9f6f1) */
+    background-color: #faf2e6;
 }
 
 .dress__item img {
-    position: absolute; /* Выравниваем картинку по нижнему правому краю (Задание 8) */
-    bottom: 0; /* Прижимаем к низу блока */
-    right: 0; /* Прижимаем к правому краю блока */
-    width: 175px; /* Уменьшенный размер картинки внутри плитки */
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 175px;
     height: 195px;
-    object-fit: cover; /* Сохраняем пропорции фото i.webp */
+    object-fit: cover;
 }
 
 .dress__title {
-    position: absolute; /* Размещаем название категории в нижнем левом углу поверх плитки (Задание 8, рис. 118) */
-    bottom: 20px; /* Отступ от нижнего края */
-    left: 22px; /* Отступ от левого края */
+    position: absolute;
+    bottom: 20px;
+    left: 22px;
     margin: 0;
     font-size: 18px;
     font-weight: 600;
     letter-spacing: 0.5px;
     color: #4a2315;
-    background-color: rgba(250, 242, 230, 0.85); /* Полупрозрачная подложка, чтобы текст хорошо читался */
+    background-color: rgba(250, 242, 230, 0.85);
     padding: 3px 8px;
 }
 
 .dress__item:hover {
-    background-color: #e6c69c; /* Интерактивная подсветка плитки при наведении */
+    background-color: #e6c69c;
 }
 
-/* =========================================================
-   СЕКЦИИ 6 и 8: Новые модели (new) и Скидки до 90% (sale)
-   ========================================================= */
 .new,
 .sale {
-    padding: 95px 0 90px; /* Большие отступы сверху и снизу, как на макете */
-    background-color: #fffaf3; /* Светлый кремовый фон */
+    padding: 95px 0 90px;
+    background-color: #fffaf3;
 }
 
 .catalog__list {
-    display: flex; /* Выстраиваем 4 карточки товаров в одну горизонтальную строку */
-    justify-content: space-between; /* Равномерные промежутки между карточками */
+    display: flex;
+    justify-content: space-between;
 }
 
-/* Карточка товара с осенней рамкой-уголками (как в макете) */
 .card {
-    width: 255px; /* Ширина одной из 4 карточек в сетке 1110px */
-    padding: 22px 20px 26px; /* Внутренние отступы карточки */
-    text-align: center; /* Центрируем фото, название и цену */
-    border: 2px solid #e0be93; /* Тёплая осенняя рамка карточки */
-    background-color: #fffdf9; /* Почти белый тёплый фон */
+    width: 255px;
+    padding: 22px 20px 26px;
+    text-align: center;
+    border: 2px solid #e0be93;
+    background-color: #fffdf9;
 }
 
 .card:hover {
-    border-color: #c46a2d; /* Выделение рамки при наведении (самостоятельное задание) */
-    background-color: #fdf3e4; /* Лёгкий тёплый фон при наведении */
+    border-color: #c46a2d;
+    background-color: #fdf3e4;
 }
 
 .card__img {
-    width: 100%; /* Фото на всю ширину карточки */
-    height: 210px; /* Одинаковая высота фото во всех карточках */
-    object-fit: cover; /* Аккуратная обрезка фотографий без искажения пропорций */
-    object-position: center; /* Центрируем кадр */
-    margin-bottom: 20px; /* Отступ до названия товара */
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    object-position: center;
+    margin-bottom: 20px;
 }
 
 .card__title {
     margin: 0 0 12px;
-    min-height: 40px; /* Одинаковая высота заголовков, чтобы цены во всех 4 карточках стояли на одной линии */
+    min-height: 40px;
     font-size: 14px;
     line-height: 20px;
     font-weight: 600;
@@ -457,21 +422,18 @@ ul {
     margin: 0;
     font-size: 18px;
     font-weight: 700;
-    color: #c46a2d; /* Осенний акцентный цвет цены */
+    color: #c46a2d;
 }
 
-/* =========================================================
-   СЕКЦИЯ 7: Подписка на скидки и подарки (discount)
-   ========================================================= */
 .discount {
-    padding: 65px 0; /* Отступы сверху и снизу */
-    background-color: #3e1e11; /* Тёмно-каштановый фон секции подписки */
-    color: #fff6ea; /* Светлый текст */
+    padding: 65px 0;
+    background-color: #3e1e11;
+    color: #fff6ea;
 }
 
 .discount__wrapper {
-    justify-content: space-between; /* Заголовок слева, форма справа */
-    align-items: center; /* Выравнивание по вертикальному центру */
+    justify-content: space-between;
+    align-items: center;
 }
 
 .discount__title {
@@ -483,44 +445,41 @@ ul {
 }
 
 .discount__form {
-    display: flex; /* Ставим поле ввода и кнопку подписки рядом в строку */
-    gap: 25px; /* Расстояние между полем e-mail и кнопкой */
+    display: flex;
+    gap: 25px;
 }
 
 .discount__input {
-    width: 255px; /* Ширина поля ввода e-mail */
-    padding: 12px 18px; /* Внутренние отступы */
-    border: none; /* Без рамки */
-    background-color: #faf2e6; /* Кремовый фон поля ввода */
-    color: #3a2117; /* Тёмный цвет вводимого текста */
+    width: 255px;
+    padding: 12px 18px;
+    border: none;
+    background-color: #faf2e6;
+    color: #3a2117;
     font-size: 14px;
 }
 
 .discount__btn {
-    width: 185px; /* Ширина кнопки «Подписаться» */
-    padding: 12px 0; /* Вертикальные отступы */
+    width: 185px;
+    padding: 12px 0;
     font-size: 14px;
 }
 
-/* =========================================================
-   СЕКЦИИ 9 и 10: Подвал сайта (footer-nav и copyright)
-   ========================================================= */
 .footer-nav {
-    padding: 70px 0 65px; /* Отступы сверху и снизу в навигации подвала */
-    background-color: #3e1e11; /* Глубокий каштановый фон подвала */
-    color: #f5e6d3; /* Светло-кремовый цвет текста */
+    padding: 70px 0 65px;
+    background-color: #3e1e11;
+    color: #f5e6d3;
 }
 
 .footer-nav__wrapper {
-    justify-content: space-between; /* Равномерно распределяем 5 колонок подвала */
+    justify-content: space-between;
 }
 
 .footer__about {
-    width: 250px; /* Ширина первой колонки с логотипом и описанием */
+    width: 250px;
 }
 
 .footer__logo {
-    display: flex; /* Выстраиваем значок и название магазина в строку */
+    display: flex;
     align-items: center;
     gap: 10px;
     margin-bottom: 24px;
@@ -539,15 +498,15 @@ ul {
 
 .footer__title {
     margin: 0 0 18px;
-    font-size: 11px; /* Маленький заголовок колонки заглавными буквами, как в макете */
+    font-size: 11px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: #f0b35a; /* Золотисто-янтарный осенний акцент */
+    color: #f0b35a;
 }
 
 .footer__list li {
-    margin-bottom: 10px; /* Расстояние между ссылками в колонке */
+    margin-bottom: 10px;
 }
 
 .footer__list a {
@@ -556,20 +515,19 @@ ul {
 }
 
 .footer__list a:hover {
-    color: #f0b35a; /* Золотистая подсветка ссылки в подвале при наведении */
+    color: #f0b35a;
     text-decoration: underline;
 }
 
-/* Секция 10: нижняя строка копирайта */
 .copyright {
-    padding: 25px 0; /* Вертикальные отступы строки копирайта */
-    background-color: #f9efe1; /* Светлый осенний фон нижней полосы */
-    color: #5c3a28; /* Коричневый текст */
+    padding: 25px 0;
+    background-color: #f9efe1;
+    color: #5c3a28;
     font-size: 14px;
 }
 
 .copyright__wrapper {
-    justify-content: space-between; /* Слева копирайт, справа ссылка на политику приватности */
+    justify-content: space-between;
     align-items: center;
 }
 
