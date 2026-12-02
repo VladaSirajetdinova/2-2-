@@ -1,0 +1,297 @@
+<!DOCTYPE html> <!-- Сообщает браузеру, что это современный HTML5-документ -->
+<html lang="ru"> <!-- Корневой тег страницы; основной язык — русский -->
+<head> <!-- Служебный раздел: кодировка, шрифты и подключение таблиц стилей -->
+    <meta charset="UTF-8"> <!-- Кодировка UTF-8 для корректного отображения кириллицы -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!-- Режим совместимости для браузера Edge -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Корректный масштаб страницы -->
+    <title>Осенний уют — Магазин тёплых вещей</title> <!-- Название страницы во вкладке браузера -->
+    <!-- Подключаем шрифт Montserrat из Google Fonts (Задание 3) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/normalize.css"> <!-- Подключаем normalize.css ДО основного файла стилей (Задание 2) -->
+    <link rel="stylesheet" href="css/style.css"> <!-- Подключаем наш основной файл стилей style.css (Задание 2) -->
+</head> <!-- Конец служебного раздела -->
+<body> <!-- Начало видимой части одностраничного сайта -->
+    <!-- Внутри header размещаются первые 2 из 10 секций макета (Задание 2) -->
+    <header class="header">
+        <!-- СЕКЦИЯ 1: Главное фиксированное меню (Задания 4 и 7) -->
+        <section class="section header-menu">
+            <div class="section__wrapper container"> <!-- Flex-обёртка шириной 1110px с 4 блоками внутри (Задание 4) -->
+                <div class="menu"> <!-- Левое меню с категориями (Задание 4) -->
+                    <ul class="mainmenu__list"> <!-- Flex-список пунктов меню -->
+                        <li class="mainmenu__item"><a class="menu__link menu__link--arrow" href="#dress">Свитера</a></li> <!-- Пункт со стрелкой выпадающего списка -->
+                        <li class="mainmenu__item"><a class="menu__link menu__link--arrow" href="#new">Напитки</a></li>
+                        <li class="mainmenu__item"><a class="menu__link menu__link--arrow" href="#sale">Подарки</a></li>
+                    </ul>
+                </div>
+                <div class="logo"> <!-- Центральный блок логотипа (Задание 4) -->
+                    <a class="logo header__logo" href="#"> <!-- Ссылка-логотип на начало страницы -->
+                        <img src="img/logo.svg" alt="Логотип Осенний уют"> <!-- Графический знак логотипа -->
+                        <span>ОСЕННИЙ УЮТ</span> <!-- Название осеннего магазина -->
+                    </a>
+                </div>
+                <div class="menu"> <!-- Правое меню с информационными разделами (Задание 4) -->
+                    <ul class="mainmenu__list">
+                        <li class="mainmenu__item"><a class="menu__link" href="#delivery">Оплата</a></li>
+                        <li class="mainmenu__item"><a class="menu__link" href="#footer">Доставка</a></li>
+                    </ul>
+                </div>
+                <div class="basket"> <!-- Блок корзины и счётчика товаров (Задание 4) -->
+                    <ul class="basket__list">
+                        <li class="basket__item">
+                            <a class="basket__link" href="#new">
+                                <img src="img/shopping-basket-button.svg" alt="Корзина"> <!-- Иконка корзины -->
+                            </a>
+                        </li>
+                        <li class="basket__item">
+                            <a class="basket__link" href="#new">
+                                <img src="img/count-products.svg" alt="Количество товаров"> <!-- Флажок с количеством товаров -->
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 2: Баннер-слайдер с управляющими кнопками (Задания 5 и 6) -->
+        <section class="section banner">
+            <div class="container"> <!-- Центрированный контейнер шириной 1110px -->
+                <div class="slider__wrapper"> <!-- Обёртка слайдера с position: relative для кнопок (Задание 6) -->
+                    <div class="slider__list"> <!-- Список слайдов -->
+                        <div class="slider__item"> <!-- Слайд: flex-контейнер с фоновым фото i.webp (Задание 5) -->
+                            <div class="slider__item-text"> <!-- Левая часть слайда: заголовок и кнопка -->
+                                <p class="slider__text">Осенняя распродажа</p> <!-- Подзаголовок акции -->
+                                <p class="slider__big-text">Скидки до 90%</p> <!-- Крупный заголовок -->
+                                <a href="#sale" class="button">Смотреть модели</a> <!-- Кнопка перехода к скидкам -->
+                            </div>
+                            <div class="slider__item-price"> <!-- Правая часть слайда: старая и новая цена -->
+                                <p class="slider__price--old">9 900 &#8381;</p> <!-- Старая перечёркнутая цена -->
+                                <p class="slider__price--new">1 900 &#8381;</p> <!-- Новая акционная цена -->
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Кнопки управления слайдером с абсолютным позиционированием (Задание 6) -->
+                    <button type="button" class="slider__button slider__button--prev" aria-label="Предыдущий слайд">
+                        <img src="img/prev.svg" alt="Назад">
+                    </button>
+                    <button type="button" class="slider__button slider__button--next" aria-label="Следующий слайд">
+                        <img src="img/next.svg" alt="Вперёд">
+                    </button>
+                </div>
+                <!-- Зона полосок-индикаторов навигации по слайдам (рис. 111) -->
+                <div class="slider__dots">
+                    <span class="slider__dot"></span>
+                    <span class="slider__dot slider__dot--active"></span> <!-- Активный слайд -->
+                    <span class="slider__dot"></span>
+                    <span class="slider__dot"></span>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <!-- Внутри main размещаются секции с 3-й по 8-ю (Задание 2) -->
+    <main>
+        <!-- СЕКЦИЯ 3: Бесплатная доставка (тёмная осенняя полоса) -->
+        <section class="section delivery" id="delivery">
+            <div class="container">
+                <h2 class="delivery__title">БЕСПЛАТНАЯ ДОСТАВКА <span>ОТ 3000₽</span></h2> <!-- Главный акцентный заголовок -->
+                <p class="delivery__text">Сделайте осенний заказ и получите тёплый подарок!</p> <!-- Пояснительный текст -->
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 4: Две осенние коллекции (аналог секции men-women из макета) -->
+        <section class="section men-women">
+            <div class="section__wrapper container"> <!-- Два блока коллекций рядом в строку -->
+                <div class="collection__item collection__item--left"> <!-- Левая коллекция -->
+                    <div class="collection__info">
+                        <h3 class="collection__title"><span>УЮТНАЯ</span> ОДЕЖДА</h3> <!-- Название коллекции -->
+                        <p class="collection__desc">Худи, пледы, обувь</p> <!-- Состав коллекции -->
+                        <a href="#dress" class="button button--small">&rarr;</a> <!-- Кнопка со стрелкой -->
+                    </div>
+                    <img class="collection__img" src="img/plaid.webp" alt="Клетчатый осенний плед"> <!-- Фото пледа -->
+                </div>
+                <div class="collection__item collection__item--right"> <!-- Правая коллекция -->
+                    <div class="collection__info">
+                        <h3 class="collection__title"><span>АРОМАТЫ</span> И УЮТ</h3> <!-- Название коллекции -->
+                        <p class="collection__desc">Свечи, парфюм, книги</p> <!-- Состав коллекции -->
+                        <a href="#new" class="button button--small">&rarr;</a> <!-- Кнопка со стрелкой -->
+                    </div>
+                    <img class="collection__img" src="img/candles.webp" alt="Осенние свечи с корицей и апельсином"> <!-- Фото свечей -->
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 5: Сетка категорий из 8 блоков в шахматном порядке (Задание 8 — секция dress) -->
+        <section class="section dress" id="dress">
+            <div class="container section__wrapper dress__wrapper"> <!-- Flex-контейнер с переносом flex-wrap: wrap -->
+                <!-- Первая строка: чередование классов grey / cream / grey / cream (Задание 8) -->
+                <div class="dress__item dress__item--grey">
+                    <img src="img/hoodie.webp" alt="Худи"> <!-- Картинка выровнена по нижнему краю через position: absolute -->
+                    <p class="dress__title">ХУДИ</p> <!-- Подпись категории в нижнем левом углу -->
+                </div>
+                <div class="dress__item dress__item--cream">
+                    <img src="img/plaid.webp" alt="Пледы">
+                    <p class="dress__title">ПЛЕДЫ</p>
+                </div>
+                <div class="dress__item dress__item--grey">
+                    <img src="img/heels.webp" alt="Туфли">
+                    <p class="dress__title">ТУФЛИ</p>
+                </div>
+                <div class="dress__item dress__item--cream">
+                    <img src="img/i.webp" alt="Какао">
+                    <p class="dress__title">КАКАО</p>
+                </div>
+                <!-- Вторая строка: обратное чередование cream / grey / cream / grey для шахматного фона -->
+                <div class="dress__item dress__item--cream">
+                    <img src="img/perfume.webp" alt="Парфюм">
+                    <p class="dress__title">ПАРФЮМ</p>
+                </div>
+                <div class="dress__item dress__item--grey">
+                    <img src="img/candles.webp" alt="Свечи">
+                    <p class="dress__title">СВЕЧИ</p>
+                </div>
+                <div class="dress__item dress__item--cream">
+                    <img src="img/book.webp" alt="Книги">
+                    <p class="dress__title">КНИГИ</p>
+                </div>
+                <div class="dress__item dress__item--grey">
+                    <img src="img/i.webp" alt="Подарки">
+                    <p class="dress__title">ПОДАРКИ</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 6: Осенние новинки (4 карточки товаров в ряд — секция new) -->
+        <section class="section new" id="new">
+            <div class="container">
+                <h2 class="section__title">ОСЕННИЕ НОВИНКИ</h2> <!-- Заголовок секции -->
+                <div class="catalog__list"> <!-- Flex-ряд из 4 карточек товаров -->
+                    <div class="card"> <!-- Карточка товара с декоративной рамкой -->
+                        <img class="card__img" src="img/hoodie.webp" alt="Укороченное белое худи">
+                        <h3 class="card__title">Укороченное худи</h3>
+                        <p class="card__price">&#8381; 3 900</p>
+                    </div>
+                    <div class="card">
+                        <img class="card__img" src="img/plaid.webp" alt="Шерстяной клетчатый плед">
+                        <h3 class="card__title">Шерстяной клетчатый плед</h3>
+                        <p class="card__price">&#8381; 4 200</p>
+                    </div>
+                    <div class="card">
+                        <img class="card__img" src="img/perfume.webp" alt="Парфюм Золотой янтарь">
+                        <h3 class="card__title">Парфюм «Золотой янтарь»</h3>
+                        <p class="card__price">&#8381; 4 800</p>
+                    </div>
+                    <div class="card">
+                        <img class="card__img" src="img/book.webp" alt="Книга для осенних вечеров">
+                        <h3 class="card__title">Книга для осенних вечеров</h3>
+                        <p class="card__price">&#8381; 1 200</p>
+                    </div>
+                </div>
+                <a href="#sale" class="button button--center">Все модели &rarr;</a> <!-- Кнопка по центру под карточками -->
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 7: Подписка на скидки и подарки (секция discount) -->
+        <section class="section discount">
+            <div class="section__wrapper container discount__wrapper"> <!-- Flex-строка: заголовок слева, форма справа -->
+                <h2 class="discount__title">ПОЛУЧАЙТЕ СКИДКИ И ПОДАРКИ</h2> <!-- Призыв к подписке -->
+                <form class="discount__form" action="#"> <!-- Форма ввода почты -->
+                    <input class="discount__input" type="email" placeholder="Ваш e-mail" required> <!-- Поле для e-mail -->
+                    <button class="button discount__btn" type="submit">Подписаться</button> <!-- Кнопка отправки -->
+                </form>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 8: Скидки до 90% (4 карточки товаров со скидкой — секция sale) -->
+        <section class="section sale" id="sale">
+            <div class="container">
+                <h2 class="section__title">СКИДКИ ДО 90%</h2> <!-- Заголовок секции скидок -->
+                <div class="catalog__list"> <!-- Flex-ряд из 4 карточек -->
+                    <div class="card">
+                        <img class="card__img" src="img/heels.webp" alt="Замшевые туфли на каблуке">
+                        <h3 class="card__title">Замшевые туфли на каблуке</h3>
+                        <p class="card__price">&#8381; 5 400</p>
+                    </div>
+                    <div class="card">
+                        <img class="card__img" src="img/candles.webp" alt="Свечи Корица и апельсин">
+                        <h3 class="card__title">Свечи «Корица и апельсин»</h3>
+                        <p class="card__price">&#8381; 1 350</p>
+                    </div>
+                    <div class="card">
+                        <img class="card__img" src="img/i.webp" alt="Осенний подарочный бокс">
+                        <h3 class="card__title">Подарочный бокс «Уют»</h3>
+                        <p class="card__price">&#8381; 3 400</p>
+                    </div>
+                    <div class="card">
+                        <img class="card__img" src="img/plaid.webp" alt="Тёплый плед в клетку">
+                        <h3 class="card__title">Тёплый плед в клетку</h3>
+                        <p class="card__price">&#8381; 2 900</p>
+                    </div>
+                </div>
+                <a href="#dress" class="button button--center">Все модели &rarr;</a> <!-- Кнопка по центру -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Внутри footer размещаются последние 2 секции (9 и 10) (Задание 2) -->
+    <footer class="footer" id="footer">
+        <!-- СЕКЦИЯ 9: Навигация и контакты в подвале (секция footer-nav) -->
+        <section class="section footer-nav">
+            <div class="section__wrapper container footer-nav__wrapper"> <!-- Flex-ряд из 5 колонок подвала -->
+                <div class="footer__about"> <!-- 1-я колонка: логотип и описание магазина -->
+                    <a class="logo footer__logo" href="#">
+                        <img src="img/logo.svg" alt="Логотип Осенний уют">
+                        <span>ОСЕННИЙ УЮТ</span>
+                    </a>
+                    <p class="footer__text">
+                        Магазин тёплого трикотажа, ароматного какао, книг и уютных деталей для вдохновляющих осенних вечеров.
+                    </p>
+                </div>
+                <div class="footer__col"> <!-- 2-я колонка: основные ссылки -->
+                    <h4 class="footer__title">Основные ссылки</h4>
+                    <ul class="footer__list">
+                        <li><a href="#">О компании</a></li>
+                        <li><a href="#dress">Каталог</a></li>
+                        <li><a href="#delivery">Доставка</a></li>
+                        <li><a href="#delivery">Оплата</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col"> <!-- 3-я колонка: категории товаров -->
+                    <h4 class="footer__title">Категории</h4>
+                    <ul class="footer__list">
+                        <li><a href="#dress">Вязаные вещи</a></li>
+                        <li><a href="#new">Горячие напитки</a></li>
+                        <li><a href="#new">Осенние ароматы</a></li>
+                        <li><a href="#sale">Подарочные наборы</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col"> <!-- 4-я колонка: полезные ссылки -->
+                    <h4 class="footer__title">Полезные ссылки</h4>
+                    <ul class="footer__list">
+                        <li><a href="#">Таблица размеров</a></li>
+                        <li><a href="#">Блог об осени</a></li>
+                        <li><a href="#">Наша миссия</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col"> <!-- 5-я колонка: соцсети -->
+                    <h4 class="footer__title">Соц сети</h4>
+                    <ul class="footer__list">
+                        <li><a href="#">VK.com</a></li>
+                        <li><a href="#">Telegram</a></li>
+                        <li><a href="#">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 10: Нижняя строка авторских прав (секция copyright) -->
+        <section class="section copyright">
+            <div class="section__wrapper container copyright__wrapper"> <!-- Flex-строка: слева копирайт, справа ссылка -->
+                <p>Copyright &copy; 2026. Осенний уют. Все права защищены</p>
+                <a href="#">Политика приватности</a>
+            </div>
+        </section>
+    </footer>
+</body> <!-- Конец видимой части страницы -->
+</html> <!-- Конец HTML-документа -->
